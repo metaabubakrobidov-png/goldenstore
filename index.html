@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Golden Store — premium zargarlik buyumlari do'koni">
+  <title>GOLDEN STORE | Luxury Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="#home" class="logo">GOLDEN<span>STORE</span><i>✦</i></a>
+
+    <nav id="navMenu">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#products">Kolleksiya</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish">☾</button>
+      <button class="icon-btn" id="favoritesBtn" aria-label="Sevimlilar">♡</button>
+      <button class="cart-btn" id="cartBtn">Savat <span id="cartCount">0</span></button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="eyebrow">THE ART OF LUXURY</span>
+        <h1>Haqiqiy nafislik<br><span>oltinda yashaydi.</span></h1>
+        <p>Har bir taqinchoq — o‘ziga xos uslub, go‘zallik va unutilmas xotira.</p>
+        <a href="#products" class="gold-btn">Kolleksiyani ko‘rish <span>↗</span></a>
+
+        <div class="hero-stats">
+          <div><strong>30+</strong><small>Mahsulotlar</small></div>
+          <div><strong>24/7</strong><small>Buyurtmalar</small></div>
+          <div><strong>100%</strong><small>Nafis dizayn</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1000&q=85" alt="Oltin zargarlik buyumlari">
+        <div class="hero-note">
+          <span>EXCLUSIVE</span>
+          <strong>GOLD<br>COLLECTION</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust container">
+    <div>✦ Nafis dizayn</div>
+    <div>✦ Premium kolleksiya</div>
+    <div>✦ Qulay xarid</div>
+    <div>✦ Tezkor buyurtma</div>
+  </section>
+
+  <section class="categories container">
+    <div class="section-title">
+      <span class="eyebrow">EXPLORE COLLECTION</span>
+      <h2>Bizning <span>kolleksiyamiz</span></h2>
+      <p>O‘zingizga mos zargarlik buyumini tanlang.</p>
+    </div>
+
+    <div class="category-grid">
+      <button class="category-card" data-category="rings">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=85" alt="Uzuklar">
+        <span>Uzuklar <b>→</b></span>
+      </button>
+      <button class="category-card" data-category="earrings">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&q=85" alt="Ziraklar">
+        <span>Ziraklar <b>→</b></span>
+      </button>
+      <button class="category-card" data-category="necklaces">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=85" alt="Marjon va zanjirlar">
+        <span>Zanjirlar <b>→</b></span>
+      </button>
+      <button class="category-card" data-category="bracelets">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=85" alt="Bilaguzuklar">
+        <span>Bilaguzuklar <b>→</b></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="products-section container" id="products">
+    <div class="section-title">
+      <span class="eyebrow">GOLDEN SELECTION</span>
+      <h2>Eng sara <span>mahsulotlar</span></h2>
+      <p>O‘z uslubingizni yorqin namoyon eting.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all">Barchasi</button>
+        <button class="filter" data-category="rings">Uzuklar</button>
+        <button class="filter" data-category="earrings">Ziraklar</button>
+        <button class="filter" data-category="necklaces">Zanjirlar</button>
+        <button class="filter" data-category="bracelets">Bilaguzuklar</button>
+        <button class="filter" data-category="sets">To‘plamlar</button>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="Mahsulot qidirish...">
+        <button id="searchBtn" aria-label="Qidirish">⌕</button>
+      </div>
+    </div>
+
+    <div class="sort-row">
+      <span id="resultCount">30 ta mahsulot</span>
+      <select id="sortSelect">
+        <option value="default">Standart saralash</option>
+        <option value="low">Avval arzonlari</option>
+        <option value="high">Avval qimmatlari</option>
+        <option value="name">Nomi bo‘yicha</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <h3>Mahsulot topilmadi</h3>
+      <p>Boshqa nom bilan qidirib ko‘ring.</p>
+    </div>
+  </section>
+
+  <section class="campaign">
+    <div class="container campaign-content">
+      <div>
+        <span class="eyebrow">TIMELESS BEAUTY</span>
+        <h2>Go‘zallik hech<br>qachon eskirmaydi.</h2>
+        <p>Har bir detalda nafislik va o‘ziga xoslik.</p>
+        <a href="#products" class="gold-btn">Xarid qilish ↗</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1000&q=85" alt="Premium oltin taqinchoqlar">
+    </div>
+  </section>
+
+  <section class="about container" id="about">
+    <span class="eyebrow">ABOUT GOLDEN STORE</span>
+    <h2>Nafislik — bu <span>bizning uslubimiz.</span></h2>
+    <p>GOLDEN STORE — turli did va uslublarga mos zargarlik buyumlari kolleksiyasi. Biz sizga chiroyli dizayn, qulay tanlov va zamonaviy xarid tajribasini taqdim etamiz.</p>
+    <div class="about-features">
+      <div><strong>01</strong><span>Chiroyli dizayn</span></div>
+      <div><strong>02</strong><span>Keng tanlov</span></div>
+      <div><strong>03</strong><span>Qulay buyurtma</span></div>
+    </div>
+  </section>
+
+  <section class="newsletter container" id="contact">
+    <span class="eyebrow">STAY CONNECTED</span>
+    <h2>Yangiliklardan xabardor bo‘ling</h2>
+    <p>Yangi kolleksiyalarimiz haqida birinchilardan bo‘lib bilib oling.</p>
+    <form id="newsletterForm">
+      <input type="email" id="emailInput" placeholder="Email manzilingiz" required>
+      <button class="gold-btn" type="submit">Obuna bo‘lish</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <a href="#home" class="logo">GOLDEN<span>STORE</span><i>✦</i></a>
+    <p>© 2026 GOLDEN STORE. Barcha huquqlar himoyalangan.</p>
+    <a href="#home">Yuqoriga ↑</a>
+  </div>
+</footer>
+
+<!-- Savat -->
+<div class="overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="drawer-heading">
+    <h2>Savatingiz</h2>
+    <button class="close-btn" id="closeCart">✕</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-bottom">
+    <div class="total-row"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+    <button class="gold-btn full-btn" id="checkoutBtn">Buyurtma berish</button>
+  </div>
+</aside>
+
+<!-- Mahsulot tafsilotlari -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-box">
+    <button class="close-btn modal-close" id="closeProduct">✕</button>
+    <div id="productDetails"></div>
+  </div>
+</div>
+
+<!-- Buyurtma -->
+<div class="modal-overlay" id="orderModal">
+  <div class="modal-box order-box">
+    <button class="close-btn modal-close" id="closeOrder">✕</button>
+    <span class="eyebrow">YOUR ORDER</span>
+    <h2>Buyurtmani rasmiylashtirish</h2>
+    <p class="order-total" id="orderTotal"></p>
+    <form id="orderForm">
+      <label>Ismingiz</label>
+      <input id="customerName" type="text" placeholder="Ismingiz" required>
+      <label>Telefon raqamingiz</label>
+      <input id="customerPhone" type="tel" placeholder="+998 90 123 45 67" required>
+      <label>Yetkazib berish manzili</label>
+      <textarea id="customerAddress" placeholder="Manzilingiz" required></textarea>
+      <button class="gold-btn full-btn" type="submit">Buyurtmani tasdiqlash</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
